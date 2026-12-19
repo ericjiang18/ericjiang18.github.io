@@ -42,7 +42,6 @@
           <a href="https://twitter.com/{{ site.author.twitter }}" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X" title="Twitter / X"><span class="icon icon-brand" aria-hidden="true">&#xf099;</span></a>
           <a href="https://www.instagram.com/{{ site.author.instagram }}/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><span class="icon icon-brand" aria-hidden="true">&#xf16d;</span></a>
           <a class="wechat-link" href="{{ '/images/profile/wechat-qr.jpg' | relative_url }}" aria-label="WeChat QR code" title="WeChat" aria-haspopup="dialog" aria-controls="wechat-dialog"><span class="icon icon-brand" aria-hidden="true">&#xf1d7;</span></a>
-          <a href="{{ '/assets/pdf/eric_resume.pdf' | relative_url }}" target="_blank" rel="noopener" aria-label="Download CV (PDF)" title="CV (PDF)"><span class="icon icon-solid" aria-hidden="true">&#xf1c1;</span></a>
         </nav>
         <nav class="page-navigation" aria-label="Main navigation">
           <a href="{% if page.url != '/' %}{{ '/' | relative_url }}{% endif %}#about-me"{% if page.url == '/' %} class="active" aria-current="location"{% endif %}>About</a>
