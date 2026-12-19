@@ -1,5 +1,34 @@
 # Publications, including the entries preserved from the original homepage.
 
+- id: "bitempo"
+  year: 2027
+  venue: "ICLR"
+  status: "Accepted"
+  title: "BiTempo: Adaptive Two-Timescale Latent Inference with Language Models for Scientific Equation Discovery"
+  authors: "Wenxiao Zhao, Dong Liu, <strong>Eric Hanchen Jiang</strong>, Yilin Chen, Yanxuan Yu, Shu Wang, Deqian Kong, Wenhao Li, Fenghua Ling, Ying Nian Wu, Haobo Li"
+
+- id: "internal-operators"
+  year: 2027
+  venue: "ICLR"
+  status: "Accepted"
+  title: "Orchestration within LLMs via Discovering and Orchestrating Internal Operators"
+  authors: "Chuan Liu, Shirou Jing, YU HU, Ruibing Song, <strong>Eric Hanchen Jiang</strong>, Ying Nian Wu, Tony Geng"
+
+- id: "memory-as-a-controlled-process"
+  year: 2027
+  venue: "ICLR"
+  status: "Accepted"
+  title: "Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents"
+  authors: "<strong>Eric Hanchen Jiang</strong>, Zhi Zhang, Yuchen Wu, Levina Li, Dong Liu, Xiao Liang, Rui Sun, Yubei Li, Edward Sun, Haozheng Luo, Zhaolu Kang, Aylin Caliskan, Kai-Wei Chang, Ying Nian Wu"
+
+- id: "rank-chain-of-thought"
+  year: 2027
+  venue: "EACL Findings"
+  status: "Accepted"
+  title: "Learning to Rank Chain-of-Thought: Using a Small Model"
+  authors: "<strong>Eric Hanchen Jiang</strong>, Haozheng Luo, Shengyuan Pang, Xiaomin Li, Zhenting Qi, Hengli Li, Cheng-Fu Yang, Zongyu Lin, Xinfeng Li, Hao Xu, Kai-Wei Chang, Ying Nian Wu"
+  url: "https://arxiv.org/abs/2505.14999"
+
 - id: "memflow"
   year: 2027
   venue: "PPoPP"
